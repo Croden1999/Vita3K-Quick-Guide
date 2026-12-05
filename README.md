@@ -44,9 +44,9 @@ RAM | 4GB | 8GB+
 Android | 最低要求 | 推荐要求 
 --- | --- | --- 
 OS | Android 9 (SDK28) | Android 11-17 (SDK37) 
-CPU | arm64-v8a | arm64-v8a+ 
+CPU | arm64-v8a | arm64-v8a 
 GPU | 支持OpenGL ES 3.2 | 支持Vulkan 
-RAM | 4GB/6GB | 8GB+
+RAM | 4GB/6GB | 8GB或更高运行内存
 
 - 如果您的Android版本处于18及更高版本，不保证更高版本的Android运行，可能存在兼容性问题
 - 如果您的配置低于最低要求，建议更换新设备
