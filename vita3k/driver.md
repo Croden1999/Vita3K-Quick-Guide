@@ -10,6 +10,8 @@
 - 对于Qualcomm Adreno 8xx GPU使用[turnip_a8xx](https://github.com/K11MCH1/AdrenoToolsDrivers/releases/download/v26.0.0-rc08/turnip_a8xx.zip)驱动，处于实验性阶段，不推荐使用该驱动。
 
 ## 安装
+如果您已从 GitHub 下载了适用于该设备的驱动 ZIP 文件，请勿解压，直接从第 2 步开始即可。想跟踪多位作者的更新，也可以用 [Driver Driver](https://github.com/chosen-man/driver-driver) 下载并按作者整理驱动文件。
+
 1. 打开Vita3K，在设置的`图形`选项卡中找到`自定义GPU驱动`，选择`下载驱动`，下载对应您设备的GPU型号的驱动；
 2. 在`自定义GPU驱动`中选择`安装驱动`，选择驱动的zip文件；
 3. 在`自定义GPU驱动`中将`Default`更换为已安装的新驱动。
